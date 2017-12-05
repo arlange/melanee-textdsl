@@ -1,0 +1,5 @@
+metaRequirements.0.namespace=org.melanee.textdsl.p2touchpoints
+metaRequirements.0.name=setPreferences
+metaRequirements.0.range=1.0
+
+instructions.configure = setPreferences();

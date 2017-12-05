@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.0"?>
+
+<!--
+-->
+
+<plugin>
+
+   <extension point="org.eclipse.ui.newWizards">
+      <!-- @generated textdef -->
+      <category
+            id="org.eclipse.emf.ecore.Wizard.category.ID"
+            name="%_UI_Wizard_category"/>
+      <wizard
+            id="org.melanee.textdsl.models.definition.textdef.presentation.TextdefModelWizardID"
+            name="%_UI_TextdefModelWizard_label"
+            class="org.melanee.textdsl.models.definition.textdef.presentation.TextdefModelWizard"
+            category="org.eclipse.emf.ecore.Wizard.category.ID"
+            icon="icons/full/obj16/TextdefModelFile.gif">
+         <description>%_UI_TextdefModelWizard_description</description>
+         <selection class="org.eclipse.core.resources.IResource"/>
+      </wizard>
+   </extension>
+
+   <extension point="org.eclipse.ui.editors">
+      <!-- @generated textdef -->
+      <editor
+            id="org.melanee.textdsl.models.definition.textdef.presentation.TextdefEditorID"
+            name="%_UI_TextdefEditor_label"
+            icon="icons/full/obj16/TextdefModelFile.gif"
+            extensions="textdef"
+            class="org.melanee.textdsl.models.definition.textdef.presentation.TextdefEditor"
+            contributorClass="org.melanee.textdsl.models.definition.textdef.presentation.TextdefActionBarContributor">
+      </editor>
+   </extension>
+
+</plugin>

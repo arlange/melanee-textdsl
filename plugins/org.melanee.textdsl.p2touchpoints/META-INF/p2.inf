@@ -1,0 +1,3 @@
+provides.0.namespace=org.melanee.textdsl.p2touchpoints
+provides.0.name=setPreferences
+provides.0.version=1.0

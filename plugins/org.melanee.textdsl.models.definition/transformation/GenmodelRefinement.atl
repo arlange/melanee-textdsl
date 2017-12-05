@@ -1,0 +1,64 @@
+-- @nsURI genmodel=http://www.eclipse.org/emf/2002/GenModel
+
+
+--*******************************************************************************
+--* Copyright (c) 2011 University of Mannheim: Chair for Software Engineering
+--* All rights reserved. This program and the accompanying materials
+--* are made available under the terms of the Eclipse Public License v1.0
+--* which accompanies this distribution, and is available at
+--* http://www.eclipse.org/legal/epl-v10.html
+--*
+--* Contributors:
+--*     - initial API and implementation and initial documentation
+--*******************************************************************************/
+
+--********************************************************
+--!!IMPORTANT!!
+--plugin.properties needs to be deleted before genmodel 
+--generation in order to get updated feature descriptions
+--********************************************************
+
+module GenmodelRefinement;
+create OUT: genmodel refining IN: genmodel;
+
+helper context genmodel!GenFeature def: getDescription: String =
+	'';
+
+-- Adds a properyDescription to the GenFeature
+rule RefineGenFeature {
+	from
+		s: genmodel!GenFeature
+	to
+		o: genmodel!GenFeature (
+			propertyDescription <- s.getDescription,
+			propertyMultiLine <- if s.ecoreFeature.name = 'literal' and s.genClass.
+					ecoreClass.name = 'Literal' then
+					true
+				else
+					s.propertyMultiLine
+				endif
+		)
+}
+
+-- Sets the basePackage
+rule RefineGenPackage {
+	from
+		s: genmodel!GenPackage
+	to
+		o: genmodel!GenPackage (
+			basePackage <- 'org.melanee.textdsl.models.definition'
+		)
+}
+
+-- Sets the basePackage operationReflection
+rule RefineGenModel {
+	from
+		s: genmodel!GenModel
+	to
+		o: genmodel!GenModel (
+			operationReflection <- true,
+			dynamicTemplates <- true,
+			templateDirectory <- 'org.melanee.textdsl.models.definition/templates',
+			complianceLevel <- #JDK60
+		)
+}

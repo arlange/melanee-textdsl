@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/org.melanee.textdsl.models.weaving/src" modelPluginID="org.melanee.textdsl.models.weaving"
+    templateDirectory="org.melanee.textdsl.models.weaving/templates" dynamicTemplates="true"
+    modelName="M2TWeaving" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="7.0" copyrightFields="false"
+    usedGenPackages="../../org.eclipse.emf.ecore/model/Ecore.genmodel#//ecore ../../org.melanee.core.models.plm/model/PLM.genmodel#//PLM"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>M2TWeaving.ecore</foreignModel>
+  <genPackages prefix="M2TWeaving" basePackage="org.melanee.textdsl.models.weaving"
+      disposableProviderFactory="true" ecorePackage="M2TWeaving.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="M2TWeaving.ecore#//SearchStrategy">
+      <genEnumLiterals ecoreEnumLiteral="M2TWeaving.ecore#//SearchStrategy/AttributePreferred"/>
+      <genEnumLiterals ecoreEnumLiteral="M2TWeaving.ecore#//SearchStrategy/EntityPreferred"/>
+      <genEnumLiterals ecoreEnumLiteral="M2TWeaving.ecore#//SearchStrategy/TraitPreferred"/>
+    </genEnums>
+    <genClasses ecoreClass="M2TWeaving.ecore#//WeavingModel">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference M2TWeaving.ecore#//WeavingModel/links"/>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingModel/findModelElementWeavingLinkForPLMElement">
+        <genParameters ecoreParameter="M2TWeaving.ecore#//WeavingModel/findModelElementWeavingLinkForPLMElement/element"/>
+      </genOperations>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingModel/findTraitWeavingLinkForPLMElement">
+        <genParameters ecoreParameter="M2TWeaving.ecore#//WeavingModel/findTraitWeavingLinkForPLMElement/element"/>
+      </genOperations>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingModel/findTextElementForOffset">
+        <genParameters ecoreParameter="M2TWeaving.ecore#//WeavingModel/findTextElementForOffset/offset"/>
+      </genOperations>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingModel/findTextElementForOffset.1">
+        <genParameters ecoreParameter="M2TWeaving.ecore#//WeavingModel/findTextElementForOffset.1/offset"/>
+        <genParameters ecoreParameter="M2TWeaving.ecore#//WeavingModel/findTextElementForOffset.1/strategy"/>
+      </genOperations>
+    </genClasses>
+    <genClasses image="false" ecoreClass="M2TWeaving.ecore#//WeavingModelContent"/>
+    <genClasses ecoreClass="M2TWeaving.ecore#//WeavingLink">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference M2TWeaving.ecore#//WeavingLink/modelElement"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference M2TWeaving.ecore#//WeavingLink/children"/>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingLink/calculateOffset"/>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//WeavingLink/calculateLength"/>
+    </genClasses>
+    <genClasses ecoreClass="M2TWeaving.ecore#//TextElement">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute M2TWeaving.ecore#//TextElement/offset"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute M2TWeaving.ecore#//TextElement/length"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute M2TWeaving.ecore#//TextElement/text"/>
+      <genOperations ecoreOperation="M2TWeaving.ecore#//TextElement/getLengthTrimmed"/>
+    </genClasses>
+    <genClasses ecoreClass="M2TWeaving.ecore#//TraitWeavingLink">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference M2TWeaving.ecore#//TraitWeavingLink/trait"/>
+    </genClasses>
+    <genClasses ecoreClass="M2TWeaving.ecore#//ExpressionWeavingLink">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute M2TWeaving.ecore#//ExpressionWeavingLink/expression"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference M2TWeaving.ecore#//ExpressionWeavingLink/definitionContext"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

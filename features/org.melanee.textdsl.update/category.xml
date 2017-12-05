@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature url="features/org.melanee.textdsl.feature_1.0.0.qualifier.jar" id="org.melanee.textdsl.feature" version="1.0.0.qualifier">
+      <category name="org.melanee.textdsl.update"/>
+   </feature>
+   <category-def name="org.melanee.textdsl.update" label="MelanEE Textual DSL"/>
+</site>

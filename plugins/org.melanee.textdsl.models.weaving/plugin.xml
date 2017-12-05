@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.0"?>
+
+<!--
+-->
+
+<plugin>
+
+   <extension point="org.eclipse.emf.ecore.generated_package">
+      <package
+            uri="http://melanee.org/M2TWeaving"
+            class="org.melanee.textdsl.models.weaving.M2TWeaving.M2TWeavingPackage"
+            genModel="model/M2TWeaving.genmodel"/>
+   </extension>
+
+</plugin>

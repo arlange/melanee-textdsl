@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature url="features/de.uni_mannheim.informatik.swt.mlm.deploy.textual.feature_1.0.0.qualifier.jar" id="de.uni_mannheim.informatik.swt.mlm.deploy.textual.feature" version="1.0.0.qualifier">
+      <category name="de.uni_mannheim.informatik.swt.mlm.deploy.textual.update"/>
+   </feature>
+   <category-def name="de.uni_mannheim.informatik.swt.mlm.deploy.textual.update" label="MelanEE Textual DSL"/>
+</site>

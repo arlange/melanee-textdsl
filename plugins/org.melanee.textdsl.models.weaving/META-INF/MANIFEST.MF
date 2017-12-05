@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.melanee.textdsl.models.weaving;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-ClassPath: .
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Export-Package: org.melanee.textdsl.models.weaving.M2TWeaving,
+ org.melanee.textdsl.models.weaving.M2TWeaving.impl,
+ org.melanee.textdsl.models.weaving.M2TWeaving.util
+Require-Bundle: org.eclipse.core.runtime,
+ org.eclipse.emf.ecore;visibility:=reexport,
+ org.melanee.core.models.plm;visibility:=reexport
+Bundle-ActivationPolicy: lazy

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel"
+    modelDirectory="/org.melanee.textdsl.models.definition/src" modelPluginID="org.melanee.textdsl.models.definition"
+    templateDirectory="org.melanee.textdsl.models.definition/templates" dynamicTemplates="true"
+    modelName="Textdef" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="6.0" copyrightFields="false"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>textdef.ecore</foreignModel>
+  <genPackages prefix="Textdef" basePackage="org.melanee.textdsl.models.definition"
+      disposableProviderFactory="true">
+    <ecorePackage href="textdef.ecore#/"/>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="textdef.ecore#//ColorEnumeration"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//ColorEnumeration/Black"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//ColorEnumeration/Red"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//ColorEnumeration/Blue"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//ColorEnumeration/Green"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="textdef.ecore#//AspectKind"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//AspectKind/before"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//AspectKind/after"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="textdef.ecore#//AspectKind/around"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//TextualVisualizer"/>
+      <genFeatures property="None" children="true" createChild="true" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//TextualVisualizer/content"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertyDescription="" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//TextualVisualizer/root"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//TextualVisualizer/aspect"/>
+      </genFeatures>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//TextualVisualizer/getContainingPLMElement"/>
+      </genOperations>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//TextualVisualizer/getContainingLMLVisualizer"/>
+      </genOperations>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//TextualVisualizer/format"/>
+      </genOperations>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="textdef.ecore#//TextualVisualizationDescriptor"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//TextualVisualizationDescriptor/name"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//TextualVisualizationDescriptor/condition"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertyDescription="" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//TextualVisualizationDescriptor/color"/>
+      </genFeatures>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//TextualVisualizationDescriptor/getContainingPLMElement"/>
+      </genOperations>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//TextualVisualizationDescriptor/getContainingTextualVisualizer"/>
+      </genOperations>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//Literal"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Literal/lower"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Literal/upper"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="" propertyMultiLine="true">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Literal/literal"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="textdef.ecore#//Value"/>
+      <genOperations>
+        <ecoreOperation href="textdef.ecore#//Value/isAttribute"/>
+      </genOperations>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//ConnectionValue"/>
+      <genFeatures notify="false" createChild="false" propertyDescription="" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//ConnectionValue/connectionEnd"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//ExpressionValue"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//ExpressionValue/expression"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//AttributeValue"/>
+      <genFeatures notify="false" createChild="false" propertyDescription="" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//AttributeValue/attribute"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//BooleanValue"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//BooleanValue/trueLiteral"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//BooleanValue/falseLiteral"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//BooleanValue/hideFalse"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//EnumerationValue"/>
+      <genFeatures property="None" children="true" createChild="true" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//EnumerationValue/mappings"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//EnumerationLiteralMapping"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//EnumerationLiteralMapping/enumerationLiteral"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//EnumerationLiteralMapping/literal"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="textdef.ecore#//AbstractColor"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//StandardColor"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//StandardColor/color"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//RGBColor"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//RGBColor/R"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//RGBColor/G"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//RGBColor/B"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="textdef.ecore#//Aspect"/>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Aspect/name"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Aspect/condition"/>
+      </genFeatures>
+      <genFeatures createChild="false" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="textdef.ecore#//Aspect/kind"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true" propertyDescription="">
+        <ecoreFeature xsi:type="ecore:EReference" href="textdef.ecore#//Aspect/content"/>
+      </genFeatures>
+    </genClasses>
+  </genPackages>
+  <usedGenPackages href="../../org.melanee.core.models.plm/model/PLM.genmodel#//PLM"/>
+</genmodel:GenModel>
