@@ -25,7 +25,7 @@
 			${release.version} specified version.
 		-->
 		<release.version>1.0.0-SNAPSHOT</release.version>
-		<release.targetPlatform>core-4.5</release.targetPlatform>
+		<release.targetPlatform>core-4.6</release.targetPlatform>
 	</properties>
 
 	<modules>
