@@ -7,7 +7,7 @@ package org.melanee.textdsl.modeleditor.editor.sourceviewerconfiguration;
 // * http://www.eclipse.org/legal/epl-v10.html
 // *
 // * Contributors:
-// *     - initial API and implementation and initial documentation
+// *    Ralph Gerbig - initial API and implementation and initial documentation
 // *******************************************************************************/
 //package org.melanee.textdsl.modeleditor.editor.sourceviewerconfiguration;
 //

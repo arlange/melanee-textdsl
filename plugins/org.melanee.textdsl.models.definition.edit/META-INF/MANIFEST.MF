@@ -7,7 +7,7 @@ Bundle-ClassPath: .
 Bundle-Activator: org.melanee.textdsl.models.definition.textdef.provider.TextdefEditPlugin$Implementation
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Export-Package: org.melanee.textdsl.models.definition.textdef.provider
 Require-Bundle: org.eclipse.core.runtime,
  org.melanee.textdsl.models.definition;visibility:=reexport,

@@ -18,7 +18,7 @@ Require-Bundle: org.eclipse.ui.editors,
  org.melanee.core.dsl.service;bundle-version="2.0.0",
  org.melanee.core.models.plm
 Bundle-ActivationPolicy: lazy
-Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Export-Package: org.melanee.textdsl.modeleditor,
  org.melanee.textdsl.modeleditor.contentassist,
  org.melanee.textdsl.modeleditor.editor,

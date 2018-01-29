@@ -7,7 +7,7 @@
  *
  * Contributors:
  *    Arne Lange - initial API and implementation and initial documentation
- *     - Maintenance
+ *    Ralph Gerbig - Maintenance
  *******************************************************************************/
 package org.melanee.textdsl.modeleditor.editor;
 
