@@ -114,7 +114,7 @@ public class TextEditorUtil {
 
 	private static void internalCreateWeavingLink(WeavingModel weavingModel, EObject target, String text, EObject parent, EStructuralFeature trait, Clabject definitionContext, String expression){
 		
-		if(trait != null && definitionContext != null && expression != null)
+		if(trait == null && definitionContext == null && expression != null)
 			throw new IllegalArgumentException("trait == null, definitionContext == null and expression != null is not supported");
 		
 		boolean isLiteral = trait == null && definitionContext == null && expression == null && text != null;
